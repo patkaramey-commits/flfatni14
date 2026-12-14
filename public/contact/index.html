@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Contact — Fire Light Films</title>
+    <link rel="icon" type="image/webp" href="/assets/logo.webp" />
+    <meta
+      name="description"
+      content="Share your script, launch timeline, or the question you are still shaping. Our producers respond within one business day."
+    />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin-wght-normal.woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/main.css" />
+    <script defer src="/assets/experience-menu.js"></script>
+    <script defer src="/assets/brief.js"></script>
+  </head>
+  <body class="route-page">
+    <!-- 3-zone fixed editorial navigation -->
+    <a class="skip-content" href="#content">Skip to content</a>
+    <!-- shared-header -->
+    <header class="site-header" id="site-header">
+      <a href="/" class="brand-lockup" aria-label="Fire Light Films Home">
+        <img
+          src="/assets/logo.webp"
+          alt="Fire Light Films logo"
+          class="brand-logo-img"
+          width="38"
+          height="38"
+        />
+        <span class="brand-wordmark">FIRE LIGHT</span>
+      </a>
+
+      <nav class="chapter-nav" aria-label="Primary navigation">
+        <a class="chapter-link" href="/">HOME</a>
+        <a class="chapter-link" href="/about/">ABOUT</a>
+        <a class="chapter-link" href="/work/">WORK</a>
+        <a class="chapter-link" href="/services/">SERVICES</a>
+        <a class="chapter-link" href="/team/">TEAM</a>
+        <a class="chapter-link is-active" aria-current="page" href="/contact/">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cta-film-btn" id="open-studio-modal" href="/contact/">
+          Start a Film
+        </a>
+        <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+      </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="/">HOME</a>
+      <a href="/about/">ABOUT</a>
+      <a href="/work/">WORK</a>
+      <a href="/services/">SERVICES</a>
+      <a href="/team/">TEAM</a>
+      <a aria-current="page" href="/contact/">CONTACT</a>
+    </nav>
+    <!-- /shared-header -->
+
+    <main tabindex="-1" class="route-page-panel" id="content">
+          <section class="route-hero">
+            <div class="route-hero-media" aria-hidden="true">
+              <img src="/assets/env/desktop/cliff_descent.webp" alt="Fire Light Films firelit stone cliff wall texture" fetchpriority="high" />
+            </div>
+            <div class="route-hero-scrim" aria-hidden="true"></div>
+            <div class="route-hero-inner">
+              <div>
+                <p class="route-kicker">03 / Start a Film</p>
+                <h1>Bring us your <em>next story.</em></h1>
+              </div>
+              <p class="route-lead">Share your script, launch timeline, or the question you are still shaping. Our producers respond within one business day.</p>
+            </div>
+          </section>
+
+              <section class="route-section">
+                <div class="contact-grid">
+                  <div class="contact-details reveal-item">
+                    <div class="contact-block">
+                      <h2>New Productions</h2>
+                      <a href="mailto:hello@firelightfilms.com">hello@firelightfilms.com</a>
+                      <small>Brand films, commercial spots, interactive cinema, and documentary commissions.</small>
+                    </div>
+                    <div class="contact-block">
+                      <h2>Turnaround</h2>
+                      <p>Within 24 Hours</p>
+                      <small>Every brief is reviewed directly by our creative director and executive producer.</small>
+                    </div>
+                    <div class="contact-block">
+                      <h2>Explore First</h2>
+                      <p><a href="/work/">Portfolio Archive</a> &nbsp;/&nbsp; <a href="/team/">Meet the Circle</a></p>
+                      <small>Browse recent films, key art, on-set breakdowns, and the eight storytellers behind the studio.</small>
+                    </div>
+                  </div>
+                  <div class="contact-form-card reveal-item">
+                    <form class="studio-form" method="post" action="mailto:hello@firelightfilms.com" enctype="text/plain" id="route-contact-form">
+                      <label class="studio-field">
+                        <span>Your name</span>
+                        <input type="text" name="name" required placeholder="Alex Rivera" autocomplete="name" />
+                      </label>
+                      <label class="studio-field">
+                        <span>Email</span>
+                        <input type="email" name="email" required placeholder="alex@studio.com" autocomplete="email" />
+                      </label>
+                      <label class="studio-field">
+                        <span>Project discipline</span>
+                        <select name="discipline">
+                          <option value="Brand & Commercial Film">Brand &amp; Commercial Film</option>
+                          <option value="Interactive / WebGL Experience">Interactive / WebGL Experience</option>
+                          <option value="Creative Direction & Key Art">Creative Direction &amp; Key Art</option>
+                          <option value="Post-Production & Finishing">Post-Production &amp; Finishing</option>
+                        </select>
+                      </label>
+                      <label class="studio-field">
+                        <span>Story concept &amp; timeline</span>
+                        <textarea name="brief" rows="4" required placeholder="Tell us about your story, deliverables, and target launch window..."></textarea>
+                      </label>
+                      <p class="brief-note">Review and send in your email app, or copy your brief to <a href="mailto:hello@firelightfilms.com">hello@firelightfilms.com</a>.</p>
+                        <div class="studio-form-actions">
+                          <button type="button" class="studio-secondary-btn copy-brief" hidden>Copy brief</button>
+                        <button type="submit" class="cta-film-btn">Open email draft</button>
+                      </div>
+                      <output class="brief-status" role="status"></output>
+                    </form>
+
+                  </div>
+                </div>
+              </section>
+
+          <footer class="route-footer">
+            <span>Fire Light Films — Crafting cinema from the first spark.</span>
+            <nav aria-label="Footer navigation">
+              <a href="/">Home</a>
+              <a href="/about/">About</a>
+              <a href="/work/">Work</a>
+              <a href="/services/">Services</a>
+              <a href="/team/">Team</a>
+              <a href="/contact/">Contact</a>
+            </nav>
+          </footer>
+    </main>
+  </body>
+</html>

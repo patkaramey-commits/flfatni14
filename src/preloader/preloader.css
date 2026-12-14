@@ -1,0 +1,121 @@
+/* Inlined by build.mjs. Keep all paints scoped to the opening overlay. */
+html.flf-wait, html.flf-wait body { overflow: hidden; overscroll-behavior: none; }
+html.flf-wait { background: #0a0605; }
+html:not(.flf-wait) #flf-loader { display: none; }
+#flf-loader {
+  --p: 0;
+  --heat: 0;
+  --w: min(80vw, 26rem);
+  --r: calc(var(--w) * .067);
+  --paper: #e8dcc8;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='176' height='176'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.84' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h176v176H0z'/%3E%3C/svg%3E");
+  position: fixed; inset: 0; overflow: hidden; z-index: 2147483646;
+  display: grid; place-items: center; isolation: isolate; touch-action: none;
+  background: radial-gradient(ellipse 56% 62% at 50% 48%, #25140c 0, #140b07 34%, #0a0605 82%, #070403);
+  color: var(--paper);
+  font: 400 clamp(.75rem, .7rem + .2vw, .9375rem)/1.5 ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  text-align: center;
+}
+#flf-loader::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: var(--grain); opacity: .055;
+}
+#flf-loader .flf-case {
+  position: relative; width: var(--w); height: calc(var(--w) * .29); margin-top: -2rem;
+  border-radius: calc(var(--w) * .05);
+  background: linear-gradient(170deg,#452d1e 0%,#291a12 24%,#1d110b 76%,#2c1b11);
+  box-shadow: inset 0 1px 1px #ffd09d69,inset 0 -1px 1px #f1b17a30,
+    inset 0 0 0 1px #f2c18c26,0 3px #120a06,0 5px 4px #0008,0 21px 36px #000a;
+}
+#flf-loader .flf-case::before, #flf-loader .flf-sand::before,
+#flf-loader .flf-head::after, #flf-loader .flf-wood::before {
+  content: ''; position: absolute; inset: 0; border-radius: inherit;
+  background: var(--grain); mix-blend-mode: overlay; opacity: .33;
+}
+#flf-loader .flf-print {
+  position: absolute; inset-inline: 0; height: 26%; display: flex;
+  align-items: center; justify-content: center; gap: 1.1em; white-space: nowrap;
+  font-size: clamp(.625rem, .575rem + .18vw, .75rem); letter-spacing: .18em; color: #e4c298;
+}
+#flf-loader .flf-print::before, #flf-loader .flf-print::after {
+  content: ''; width: 8%; height: 1px; background: #e4c29852;
+}
+#flf-loader .flf-direction { bottom: 0; letter-spacing: .24em; }
+#flf-loader .flf-sand {
+  position: absolute; inset: 26% 3%; border-radius: calc(var(--r) * .37);
+  background: linear-gradient(90deg,#1a0f0a, #553123 45%, #2c1911);
+  box-shadow: 0 1px 1px #ffc4864f, inset 0 2px 6px #050200ef;
+}
+#flf-loader .flf-sand::before {
+  opacity: .95; background: var(--grain), repeating-conic-gradient(#ffce9066 0 25%,#150b0699 0 50%) 0 0/3px 3px;
+}
+#flf-loader .flf-match {
+  position: absolute; inset: 11% 3%; overflow: hidden; border-radius: calc(var(--r) * .42);
+}
+#flf-loader .flf-path { position: absolute; inset: 50% 10%; }
+#flf-loader .flf-pin { position: absolute; left: calc(var(--p) * 100%); width: 0; height: 0; }
+#flf-loader .flf-wood {
+  position: absolute; right: 0; top: calc(var(--r) * -.31);
+  width: calc(var(--w) * .65); height: calc(var(--r) * .62);
+  border-radius: 3px 0 0 3px;
+  background: repeating-linear-gradient(1deg, transparent 0 2px,#75380427 3px,transparent 4px 6px),
+    linear-gradient(#f1d190,#ffeecc 14%,#deb57b 45%,#b8884c 72%,#88532d 76%,#d6a269);
+  box-shadow: inset 2px 0 2px #fff7d5a6,0 5px 7px #050200bf;
+}
+#flf-loader .flf-wood::before { opacity: .65; }
+#flf-loader .flf-head {
+  position: absolute; width: calc(2 * var(--r)); aspect-ratio: 1;
+  transform: translate(-50%,-50%);
+  border-radius: 48% 53% 50% 46% / 50% 48% 52% 48%;
+  background: radial-gradient(ellipse 30% 26% at 33% 21%,#fff6df88,transparent),
+    radial-gradient(circle at 41% 29%, #e5714d, #c4381a 43%, #8c2312 68%, #54140a 86%);
+  box-shadow: inset 1px 2px 2px #ffc09869,inset -2px -5px 4px #4b0c0982,0 7px 9px #07020099;
+}
+#flf-loader .flf-head::after { opacity: .58; }
+#flf-loader .flf-head::before {
+  content: ''; position: absolute; inset: -1px; border-radius: inherit;
+  opacity: var(--heat); background: radial-gradient(at 80% 72%,#ffd27a,transparent 58%);
+  box-shadow: 0 0 20px #ff6300, 0 0 55px #f55400;
+}
+#flf-loader .flf-state {
+  position: absolute; top: calc(100% + 2.25rem); width: 100%;
+  letter-spacing: .045em; color: var(--paper);
+}
+#flf-loader .flf-access { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#flf-loader .flf-bloom {
+  position: absolute; left: 87.6%; top: 24%; width: 75vmax; aspect-ratio: 1;
+  pointer-events: none; transform: translate(-50%,-50%) scale(.01); opacity: 0;
+  background: radial-gradient(circle,#ffe5a3 0,#ffd27a 6%,#ffad39 14%,#e76511 25%,#9331076e 32%,#91300916 42%,transparent 50%);
+  mix-blend-mode: screen;
+  will-change: transform, opacity;
+}
+#flf-loader canvas { position: absolute; pointer-events: none; }
+#flf-loader .flf-sparks { left: -50%; top: -115%; width: 200%; height: 360%; }
+#flf-loader .flf-flame {
+  left: 87.6%; top: 42%; width: 29%; aspect-ratio: 2/3;
+  transform: translate(-50%,-100%); transform-origin: bottom center;
+  filter: drop-shadow(0 0 9px #ff730077);
+}
+#flf-loader .flf-lit .flf-head::before { opacity: .1; }
+#flf-loader .flf-lit .flf-head {
+  background: radial-gradient(circle at 43% 12%, #ffbd51,#a92d0c 26%, #3e1409 62%,#130805);
+}
+#flf-loader .flf-lit .flf-wood {
+  box-shadow: inset -42px 0 20px -22px #451906, 0 5px 7px #050200bf;
+}
+#flf-loader .flf-lit .flf-flame:where(i) {
+  width: 11%; border-radius: 90% 12% 70% 50%;
+  background: radial-gradient(ellipse at bottom, #6fc8ff, #fff3ba 26%,#ffd27a 46%,#f5a623 70%,transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  #flf-loader .flf-case { animation: flf-appear .16s ease-out; }
+  #flf-loader .flf-match, #flf-loader .flf-bloom { display: none; }
+  #flf-loader .flf-sand::after {
+    content: ''; position: absolute; left: 4%; right: 4%; top: 48%; height: 3px;
+    background: #ffd27a; transform: scaleX(var(--p)); transform-origin: left;
+  }
+}
+@keyframes flf-appear { from { opacity: 0; } }
+
+/* Keep offscreen stills out of initial transfer on reduced-motion devices. */
+body.static-film .typography-layer > div.flf-deferred { background-image: none; }

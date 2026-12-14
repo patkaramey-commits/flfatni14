@@ -1,0 +1,16 @@
+    <script>
+      performance.mark('flf-start');
+      document.documentElement.classList.add('flf-wait');
+      const preference = matchMedia('(prefers-reduced-motion: reduce)');
+      document.body.classList.remove('static-film');
+      preference.addEventListener('change', () => location.reload());
+      // Fail open even if a JS module never arrives.
+      const failOpen = setTimeout(() => {
+        document.querySelectorAll('[data-flf-lock]').forEach(el => el.inert = false);
+        document.getElementById('flf-loader')?.remove();
+        if (!document.querySelector('[data-flf-lock]')) document.body.classList.add('static-film');
+        document.documentElement.classList.remove('flf-wait');
+        window.dispatchEvent(new Event('flf:revealed'));
+      }, 14400);
+      window.addEventListener('flf:revealed', () => clearTimeout(failOpen), {once:true});
+    </script>

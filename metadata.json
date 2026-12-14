@@ -1,0 +1,6 @@
+{
+  "name": "Fire Light Films",
+  "description": "Fire Light Films — An interactive scroll-driven cinematic journey through humanity's discovery of fire, studio portfolio, and storytellers' circle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
